@@ -29,9 +29,9 @@ Why didn't I think of that before?? I have 1.5 balls of leftover striped yarn, i
 [^1]: You may recall that this pattern was also one of the options for the rite of passage Sweater project.
 [^2]: One thing about Rebecca Clow is that she is going to give you options. Nearly all of her patterns feature ways to customize the look, not just the fit or yarn weight aspect, but from a design/features standpoint. Every pattern is like 5-in-1. I stan forever. 
 
-| ![image]({{ site.baseurl }}/assets/images/firth.jpg) | ![image]({{ site.baseurl }}/assets/images/First_vest.jpg) | 
+| ![image]({{ site.baseurl }}/assets/images/firth.jpg) | ![image]({{ site.baseurl }}/assets/images/Firth_vest.jpg) | 
 
-> *Left:* The Firth, sweater form. *Right*: The First, vest form.
+> *Left:* The Firth, sweater form. *Right*: The Firth, vest form.
 
 ## Project Info
 > Pattern: [Firth Sweater by Rebecca Clow](https://www.ravelry.com/patterns/library/firth-sweater)
@@ -49,7 +49,7 @@ With my experience knitting the Sadie sweater, I knew what to expect from the kn
 IT TURNS OUT that I simply misunderstood where to measure the back length from. The Firth pattern made that very explicit - you place a stitch marker at a certain point and then measure from there. Turns out in the original sweater, I measured from the top of the back piece... about an inch or so above where I should have measured it. Oops. But I can at least take comfort in the fact that it's not entirely my body's fault. 
 
 
-| ![image]({{ site.baseurl }}/assets/images/IMG_9020.jpeg) | ![image]({{ site.baseurl }}/assets/images/IMG_9030.jpeg) | 
+| ![image]({{ site.baseurl }}/assets/images/IMG_9029.jpeg) | ![image]({{ site.baseurl }}/assets/images/IMG_9030.jpeg) | 
 
 > *Left:* ~4 weeks of progress. Currently 3 or so inches from where I joined in the round under the arm holes.  *Right*: Ribbing detail under left arm hole.
 
