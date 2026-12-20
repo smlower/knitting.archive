@@ -25,7 +25,7 @@ Mary Benton Hummel, teacher, had been leading the Beginning Knitting 101 class f
 
 > Mary-Benton Hummel, seriously over-educated with six college degrees, has been teaching with Community Education since 1980. Best known for her Cemetery Walking Tour, she also offers a smorgasbord of classes in other areas such as knitting, letterpress printing, basketry, and pop-up cards. She loves to teach and will share anything she knows on almost any subject. Mary-Benton has chipmunks living under her back porch.
 
-Enough said. Her task was akin to teaching a kid to ride a bike, show first, then let it rip. Afterall, the best way to learn is to do. In just three classes, we learned about knitting, purling, garter & stockinette, ribbing, size 1 needles, size 17 needles, a shawl surging in popularity thanks to Martha Stewart's perp walk, smuggling needles onto an airplane, and the importance of securing your spot at the cemetery before all the good plots are taken. 
+Enough said. Her task was akin to teaching a kid to ride a bike, show first, then let it rip. After all, the best way to learn is to do. In just three classes, we learned about knitting, purling, garter & stockinette, ribbing, size 1 needles, size 17 needles, a shawl surging in popularity thanks to Martha Stewart's perp walk, smuggling needles onto an airplane, and the importance of securing your spot at the cemetery before all the good plots are taken. 
 
 
 So I signed up for a knitting class, learned a lifetime's worth of wisdom for a relatively small fee, and fell in love with knitting. 
