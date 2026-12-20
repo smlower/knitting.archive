@@ -21,8 +21,8 @@
 title: knitting.archive
 email: sidneylower96@gmail.com
 description: Blog for documenting knitting progress.
-baseurl: /knitting.archive # base path of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "/knitting.archive" # base path of your site, e.g. /blog
+url: "https://github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: es_em_ell
 github_username:  smlower
 paginate: 10
