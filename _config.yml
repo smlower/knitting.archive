@@ -27,7 +27,8 @@ url: "" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: es_em_ell
 github_username:  smlower
 paginate: 10
-paginate_path: "/page:num/"
+# since index lives in root, omit baseurl from paginate path
+paginate_path: "./page:num/"
 permalink: pretty
 
 # Build settings
